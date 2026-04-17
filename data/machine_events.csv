@@ -1,0 +1,58 @@
+event_id,timestamp,day,event_type,station,operator_id,speed_before_rpm,speed_after_rpm,notes
+EV-0008,2024-01-08 08:00,7,MAINTENANCE,ST-04,TECH-01,,,Hydraulic fluid change
+EV-0009,2024-01-15 08:00,14,MAINTENANCE,ST-06,TECH-01,,,Scheduled preventive maintenance
+EV-0015,2024-01-21 12:00,20,ALERT,ST-08,OP-101,,,Emergency stop triggered — operator intervention
+EV-0010,2024-01-22 11:00,21,MAINTENANCE,ST-05,TECH-01,,,Belt replacement
+EV-0002,2024-01-30 07:00,29,SPEED_CHANGE,ST-04,OP-101,980,1180,Management directive — increase throughput
+EV-0001,2024-01-30 08:00,29,SPEED_CHANGE,ST-02,OP-201,1200,1450,Management directive — increase throughput
+EV-0016,2024-01-31 16:05,30,ALERT,ST-01,OP-202,,,Vibration threshold exceeded
+EV-0017,2024-02-01 15:09,31,ALERT,ST-06,,,,Vibration threshold exceeded
+EV-0018,2024-02-02 21:59,32,ALERT,ST-04,OP-101,,,Lubrication interval overdue
+EV-0019,2024-02-03 06:49,33,ALERT,ST-06,,,,Vibration threshold exceeded
+EV-0011,2024-02-05 08:00,35,MAINTENANCE,ST-04,,,,Belt replacement
+EV-0020,2024-02-05 16:49,35,ALERT,ST-03,OP-202,,,Output counter mismatch
+EV-0021,2024-02-12 06:01,42,ALERT,ST-04,,,,Lubrication interval overdue
+EV-0022,2024-02-13 21:56,43,ALERT,ST-02,,,,PLC communication timeout
+EV-0023,2024-02-14 21:24,44,ALERT,ST-02,OP-202,,,Conveyor belt slip detected
+EV-0003,2024-02-15 07:00,45,SPEED_CHANGE,ST-02,OP-101,1450,1600,Second speed increase — client order pressure
+EV-0004,2024-02-15 08:00,45,SPEED_CHANGE,ST-03,OP-201,1100,1300,Second speed increase — client order pressure
+EV-0024,2024-02-18 02:54,48,ALERT,ST-04,OP-301,,,Emergency stop triggered — operator intervention
+EV-0012,2024-02-19 11:00,49,MAINTENANCE,ST-08,TECH-01,,,Unscheduled corrective — bearing failure
+EV-0025,2024-02-27 12:47,57,ALERT,ST-07,OP-101,,,Pressure drop on pneumatic line
+EV-0026,2024-02-27 21:06,57,ALERT,ST-02,OP-101,,,Conveyor belt slip detected
+EV-0027,2024-02-28 18:39,58,ALERT,ST-04,,,,Vibration threshold exceeded
+EV-0028,2024-02-28 23:37,58,ALERT,ST-02,,,,Lubrication interval overdue
+EV-0029,2024-02-29 10:03,59,ALERT,ST-05,OP-202,,,Temperature sensor out of range
+EV-0030,2024-03-01 09:05,60,ALERT,ST-03,OP-101,,,Vibration threshold exceeded
+EV-0031,2024-03-01 14:47,60,ALERT,ST-06,OP-101,,,PLC communication timeout
+EV-0032,2024-03-04 01:58,63,ALERT,ST-06,OP-301,,,Lubrication interval overdue
+EV-0006,2024-03-04 06:00,63,SPEED_CHANGE,ST-04,OP-201,1180,1400,Third speed increase — volume offset strategy
+EV-0007,2024-03-04 06:00,63,SPEED_CHANGE,ST-06,OP-201,900,1050,Third speed increase — volume offset strategy
+EV-0005,2024-03-04 07:00,63,SPEED_CHANGE,ST-02,OP-101,1600,1780,Third speed increase — volume offset strategy
+EV-0033,2024-03-04 17:57,63,ALERT,ST-05,OP-202,,,Temperature sensor out of range
+EV-0034,2024-03-06 17:36,65,ALERT,ST-06,OP-201,,,Output counter mismatch
+EV-0035,2024-03-07 18:24,66,ALERT,ST-05,OP-202,,,Temperature sensor out of range
+EV-0036,2024-03-09 20:19,68,ALERT,ST-04,OP-202,,,Conveyor belt slip detected
+EV-0037,2024-03-10 11:50,69,ALERT,ST-04,OP-201,,,Emergency stop triggered — operator intervention
+EV-0013,2024-03-11 07:00,70,MAINTENANCE,ST-02,TECH-01,,,Filter replacement + sensor check
+EV-0038,2024-03-11 08:33,70,ALERT,ST-08,OP-101,,,Output counter mismatch
+EV-0039,2024-03-12 02:17,71,ALERT,ST-02,OP-202,,,PLC communication timeout
+EV-0040,2024-03-13 19:27,72,ALERT,ST-05,OP-202,,,Emergency stop triggered — operator intervention
+EV-0041,2024-03-14 12:57,73,ALERT,ST-02,OP-301,,,Vibration threshold exceeded
+EV-0042,2024-03-15 09:18,74,ALERT,ST-04,OP-101,,,Temperature sensor out of range
+EV-0043,2024-03-15 12:21,74,ALERT,ST-07,OP-101,,,Emergency stop triggered — operator intervention
+EV-0044,2024-03-16 03:28,75,ALERT,ST-05,,,,Pressure drop on pneumatic line
+EV-0045,2024-03-17 02:56,76,ALERT,ST-07,OP-201,,,Emergency stop triggered — operator intervention
+EV-0046,2024-03-18 00:30,77,ALERT,ST-04,OP-201,,,Vibration threshold exceeded
+EV-0048,2024-03-19 01:46,78,ALERT,ST-03,OP-101,,,Conveyor belt slip detected
+EV-0047,2024-03-19 15:06,78,ALERT,ST-04,,,,Vibration threshold exceeded
+EV-0049,2024-03-20 16:14,79,ALERT,ST-04,,,,Lubrication interval overdue
+EV-0014,2024-03-21 08:00,80,MAINTENANCE,ST-06,TECH-01,,,Scheduled preventive maintenance
+EV-0050,2024-03-22 06:17,81,ALERT,ST-03,OP-101,,,Conveyor belt slip detected
+EV-0051,2024-03-23 14:45,82,ALERT,ST-05,,,,Output counter mismatch
+EV-0052,2024-03-24 12:46,83,ALERT,ST-03,OP-101,,,Output counter mismatch
+EV-0054,2024-03-26 00:02,85,ALERT,ST-01,OP-101,,,PLC communication timeout
+EV-0053,2024-03-26 16:20,85,ALERT,ST-05,OP-301,,,Conveyor belt slip detected
+EV-0055,2024-03-27 06:46,86,ALERT,ST-05,OP-202,,,Conveyor belt slip detected
+EV-0056,2024-03-27 09:21,86,ALERT,ST-02,,,,Emergency stop triggered — operator intervention
+EV-0057,2024-03-28 18:31,87,ALERT,ST-02,OP-201,,,Lubrication interval overdue

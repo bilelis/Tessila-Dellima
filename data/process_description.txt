@@ -1,0 +1,160 @@
+================================================================================
+TESSILA INDUSTRIES — PRODUCTION PROCESS DESCRIPTION
+Internal Reference Document | Quality Engineering Onboarding
+Read this document before opening any data file.
+================================================================================
+
+OVERVIEW
+--------
+Tessila Industries operates a linear 8-step manufacturing process for the production
+of finished industrial components supplied to European retail clients. The process
+runs continuously across three shifts (Morning: 06:00–14:00, Afternoon: 14:00–22:00,
+Night: 22:00–06:00), five days per week, with occasional Saturday operation during
+peak demand periods.
+
+The facility houses three production lines, each capable of running the full 8-step
+sequence. All lines share the same inspection infrastructure and quality management
+system. Machine speed settings are applied line-wide and are controlled centrally by
+shift supervisors or management.
+
+--------------------------------------------------------------------------------
+STEP 1 — RAW MATERIAL INTAKE & VERIFICATION (Station ST-01)
+--------------------------------------------------------------------------------
+Raw materials arrive from two approved suppliers. Upon arrival, a receiving operator
+logs the delivery, checks quantities against the purchase order, and performs a
+visual inspection of material condition (packaging integrity, absence of visible
+contamination). Approved batches are tagged and moved to the pre-production buffer
+zone. Rejected deliveries are quarantined and flagged for supplier return.
+
+Responsible actors: Receiving Operator, Warehouse Supervisor
+Typical duration: 20–40 minutes per delivery
+Known issue: Supplier B occasionally delivers materials slightly outside dimensional
+tolerance. These are currently accepted under a verbal exception agreement that is
+not documented in the quality management system.
+
+--------------------------------------------------------------------------------
+STEP 2 — MATERIAL PREPARATION & PRE-PROCESSING (Station ST-02)
+--------------------------------------------------------------------------------
+Materials are cut, shaped, or pre-treated according to the production order
+specification. This station operates two high-speed cutting and forming machines
+(M-201 and M-202). Speed settings at ST-02 have been increased three times over the
+past six months per management directive.
+
+Responsible actors: Machine Operator (Morning/Afternoon/Night pool)
+Typical duration: Continuous — approx. 4.2 units/minute at baseline speed
+Known issue: At speeds above 1,450 RPM, the dimensional tolerance on output parts
+begins to drift. This was documented in a 2022 maintenance report but no formal
+speed ceiling has been enforced since. Operators have flagged this verbally but no
+corrective action has been recorded.
+
+--------------------------------------------------------------------------------
+STEP 3 — QUALITY GATE 1 — IN-PROCESS INSPECTION (Station ST-03)
+--------------------------------------------------------------------------------
+A sample of 10% of units exiting ST-02 is inspected against dimensional and surface
+quality criteria. Units failing inspection are set aside for rework or scrapped.
+Passing units proceed to assembly.
+
+Responsible actors: Inspector (INS-A, INS-B, or INS-C depending on shift)
+Typical duration: 2–3 minutes per sampled unit
+Known issue: During high-volume periods, the sampling rate has been informally
+reduced to 5% to avoid creating a bottleneck. This reduction is not documented and
+is inconsistently applied depending on which inspector is on shift.
+
+--------------------------------------------------------------------------------
+STEP 4 — ASSEMBLY & COMPONENT INTEGRATION (Station ST-04)
+--------------------------------------------------------------------------------
+Pre-processed parts are assembled with secondary components sourced from an internal
+sub-assembly cell. Assembly is performed by hand with pneumatic tooling assistance.
+This is the most labor-intensive step and the most sensitive to operator fatigue and
+throughput pressure.
+
+Responsible actors: Assembly Operators (dedicated pool, not shared with ST-02)
+Typical duration: 6–9 minutes per unit at standard pace
+Known issue: When upstream throughput increases (as a result of ST-02 speed increases),
+ST-04 becomes the primary bottleneck. Operators have reported being pressured to skip
+torque verification steps during high-volume periods. This is the most frequently cited
+root of assembly misalignment defects.
+
+--------------------------------------------------------------------------------
+STEP 5 — SURFACE TREATMENT (Station ST-05)
+--------------------------------------------------------------------------------
+Assembled units undergo surface treatment (coating or finishing) in a semi-automated
+booth. The process is time-sensitive: units must enter the treatment stage within
+45 minutes of exiting ST-04. If the buffer between ST-04 and ST-05 grows too large,
+units exceed this window and require manual pre-treatment before coating, adding
+cycle time.
+
+Responsible actors: Surface Treatment Technician
+Typical duration: 8–12 minutes per unit
+Known issue: Buffer overflow between ST-04 and ST-05 is a recurring problem during
+Night shift. Two treatment-related defect types (paint adhesion failure, seal defect)
+are disproportionately logged during this shift.
+
+--------------------------------------------------------------------------------
+STEP 6 — INTERMEDIATE STORAGE & BATCH FORMATION (Station ST-06)
+--------------------------------------------------------------------------------
+Treated units are held in a climate-controlled intermediate storage area and grouped
+into batches of 80–200 units for the final inspection stage. Batch formation is
+performed manually by warehouse staff.
+
+Responsible actors: Warehouse Staff
+Typical duration: Variable — depends on production flow rate
+Known issue: Batch labeling errors have caused units from different production dates
+to be mixed in the same batch. This makes defect traceability difficult and has
+resulted in inspection data that cannot be reliably linked to a specific shift or
+operator.
+
+--------------------------------------------------------------------------------
+STEP 7 — FINAL QUALITY INSPECTION (Station ST-07)
+--------------------------------------------------------------------------------
+Each formed batch undergoes a full inspection against the client quality specification.
+Defect types checked include: dimensional deviation, surface finish, assembly
+correctness, and completeness of components. Batches are classified as PASS, REWORK,
+or FAIL. FAIL batches are scrapped or returned for full disassembly.
+
+Responsible actors: Senior Inspector (INS-A is the only certified senior inspector;
+INS-B and INS-C are junior and operate under supervision in principle, though
+unsupervised inspection by junior staff is common during Night shift).
+Typical duration: 30–90 minutes per batch depending on batch size
+Known issue: There is no formal calibration schedule for inspection instruments.
+One calliper set used by INS-C was found to be out of calibration during an internal
+audit in Month 2, but was not replaced until Month 4.
+
+--------------------------------------------------------------------------------
+STEP 8 — PACKAGING & DISPATCH (Station ST-08)
+--------------------------------------------------------------------------------
+Approved batches are packaged according to client specifications, labeled, and staged
+for logistics. A dispatch checklist is completed and signed by the shift supervisor.
+The signed checklist is the only formal record of outgoing goods and is stored in
+paper form only.
+
+Responsible actors: Packaging Operator, Shift Supervisor
+Typical duration: 15–25 minutes per batch
+Known issue: On three recorded occasions, dispatch documentation was signed by an
+operator rather than a shift supervisor (supervisors absent or occupied elsewhere).
+Client contracts require supervisor sign-off. This represents a compliance exposure.
+
+================================================================================
+SUMMARY OF KNOWN PROCESS WEAKNESSES (as reported internally, pre-engagement)
+================================================================================
+
+  1. No enforced speed ceiling at ST-02 despite documented risk above 1,450 RPM.
+  2. Informal reduction of Quality Gate 1 sampling rate under throughput pressure.
+  3. ST-04 assembly verification steps skipped under high-volume conditions.
+  4. Night shift ST-05 buffer overflow causing surface treatment defects.
+  5. Batch traceability broken by ST-06 labeling inconsistencies.
+  6. Junior inspectors operating unsupervised at ST-07 during Night shift.
+  7. No instrument calibration schedule at ST-07.
+  8. Dispatch compliance gap at ST-08 (operator sign-off vs. supervisor sign-off).
+
+================================================================================
+NOTE TO QUALITY ENGINEERING TEAM
+================================================================================
+The weaknesses listed above are self-reported by Tessila's internal quality manager.
+They may be incomplete, understated, or inaccurate. Your analysis of the data files
+should be used to independently verify, quantify, and prioritize these issues.
+You are not required to accept this list as exhaustive or correct.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
